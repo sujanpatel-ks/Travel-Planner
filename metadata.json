@@ -1,0 +1,8 @@
+{
+  "name": "VoyageX - Travel Booking Platform",
+  "description": "A modern, responsive travel booking website for flights, trains, and buses with a complete booking flow, user dashboard, and document analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
